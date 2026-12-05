@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "aqsentinel: a research toolkit for urban air-quality monitoring with low-cost sensor networks"
+type: software
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Islam
+    given-names: "Md. Rashedul"
+keywords:
+  - air quality
+  - AQI
+  - PM2.5
+  - low-cost sensors
+  - calibration
+  - anomaly detection
+  - forecasting
+abstract: >-
+  Python tools for AQI computation, field calibration of low-cost PM2.5
+  sensors, sensor-network data quality flags and short-term PM2.5
+  forecasting. Research and educational software; not an official AQI
+  reporting system or a regulatory-grade monitoring method.
+references:
+  - type: article
+    title: "PRISMA Guided Review of AI Driven Automated Control Systems for Real Time Air Quality Monitoring in Smart Cities"
+    year: 2024
+    authors:
+      - family-names: Siddiki
+        given-names: A.
+      - family-names: Al-Arafat
+        given-names: M.
+      - family-names: Arif
+        given-names: I.
+      - family-names: Islam
+        given-names: M. R.
+    notes: >-
+      Related review article. This software is an independent open toolkit
+      motivated by the themes of the review; it is not software described
+      in the article.
